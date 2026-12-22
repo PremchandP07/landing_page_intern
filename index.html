@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadence — Ship clarity, not status meetings</title>
+  <meta
+    name="description"
+    content="Cadence is a calm workspace for product specs, team decisions, and release roadmaps — built for focused software teams."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231A4D3E'/%3E%3Ccircle cx='12' cy='16' r='4.5' stroke='%23FAF9F6' stroke-width='2' fill='none'/%3E%3Ccircle cx='20.5' cy='16' r='4.5' fill='%23FAF9F6'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="Cadence home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect width="24" height="24" rx="6" fill="#1A4D3E" />
+            <circle cx="9.25" cy="12" r="3.4" stroke="#FAF9F6" stroke-width="1.6" />
+            <circle cx="15.25" cy="12" r="3.4" fill="#FAF9F6" />
+          </svg>
+        </span>
+        <span class="brand-name">Cadence</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#cta" class="nav-login">Sign in</a>
+        <a href="#cta" class="btn btn-primary btn-sm">Start free</a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <div class="mobile-menu-footer">
+        <a href="#cta" class="btn btn-ghost btn-block">Sign in</a>
+        <a href="#cta" class="btn btn-primary btn-block">Start free</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy reveal">
+          <a href="#features" class="announcement">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span class="announcement-tag">New</span>
+            <span>Cadence 2.4 — Automated weekly release digests</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+
+          <h1 class="hero-title">
+            Ship <em>clarity</em>,<br />not status meetings.
+          </h1>
+
+          <p class="hero-subtitle">
+            A calm workspace where product specs, team decisions, and release roadmaps stay connected—so everyone knows what matters next without chasing threads.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#cta" class="btn btn-primary btn-lg">Start free — 14 days</a>
+            <a href="#how-it-works" class="btn btn-secondary btn-lg">
+              See how it works
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <p class="hero-note">No credit card required · Free for teams up to 5</p>
+        </div>
+
+        <!-- Interactive Workspace Preview -->
+        <div class="product-frame reveal" aria-label="Interactive preview of the Cadence workspace">
+          <div class="frame-chrome">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="frame-breadcrumb">
+              <span>Acme Product</span>
+              <span class="sep">/</span>
+              <span class="current" id="frame-current-label">Q4 Release Overview</span>
+            </div>
+            <div class="frame-status">
+              <span class="status-pill">Synced with GitHub</span>
+            </div>
+          </div>
+
+          <div class="frame-body">
+            <aside class="frame-sidebar" aria-label="Workspace views">
+              <div class="sidebar-group-label">Workspace</div>
+              <button class="sidebar-tab is-active" type="button" data-view="overview" role="tab" aria-selected="true">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.4" />
+                  <rect x="9" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.4" />
+                  <rect x="2" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.4" />
+                  <rect x="9" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.4" />
+                </svg>
+                Overview
+              </button>
+              <button class="sidebar-tab" type="button" data-view="roadmap" role="tab" aria-selected="false">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2 4H9M2 8H14M2 12H11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                </svg>
+                Roadmap
+              </button>
+              <button class="sidebar-tab" type="button" data-view="decisions" role="tab" aria-selected="false">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8.5L6.2 11.5L13 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Decisions
+              </button>
+
+              <div class="sidebar-divider"></div>
+              <div class="sidebar-group-label">Active Cycle</div>
+              <div class="sidebar-cycle">
+                <div class="cycle-row">
+                  <span>v2.4 — Calm Sync</span>
+                  <span class="mono" id="cycle-percent">75%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="cycle-progress" style="width: 75%;"></div>
+                </div>
+                <p class="cycle-meta" id="cycle-meta">3 of 4 milestones complete</p>
+              </div>
+            </aside>
+
+            <div class="frame-main">
+              <!-- Overview View -->
+              <div class="workspace-view is-active" data-panel="overview">
+                <div class="view-header">
+                  <div>
+                    <h3>Q4 Release — Onboarding Refresh</h3>
+                    <p>Owner: Maya Lin · Target ship: Dec 18</p>
+                  </div>
+                  <span class="pill pill-sage">On track</span>
+                </div>
+
+                <div class="metric-row">
+                  <div class="metric-card">
+                    <span class="metric-label">Open specs</span>
+                    <span class="metric-value">6</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-label">Decisions logged</span>
+                    <span class="metric-value">14</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-label">Ship confidence</span>
+                    <span class="metric-value" id="confidence-value">92%</span>
+                  </div>
+                </div>
+
+                <div class="checklist-header">
+                  <span>Release checklist</span>
+                  <span class="mono">Click to toggle</span>
+                </div>
+                <ul class="task-list" id="interactive-tasks">
+                  <li>
+                    <label class="task-item is-done">
+                      <input type="checkbox" checked />
+                      <span class="task-check" aria-hidden="true"></span>
+                      <span class="task-text">Finalize empty-state copy for first workspace</span>
+                      <span class="task-tag">Design</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="task-item is-done">
+                      <input type="checkbox" checked />
+                      <span class="task-check" aria-hidden="true"></span>
+                      <span class="task-text">Ship GitHub PR status webhook integration</span>
+                      <span class="task-tag">Engineering</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="task-item is-done">
+                      <input type="checkbox" checked />
+                      <span class="task-check" aria-hidden="true"></span>
+                      <span class="task-text">Verify digest email rendering on mobile clients</span>
+                      <span class="task-tag">QA</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="task-item">
+                      <input type="checkbox" />
+                      <span class="task-check" aria-hidden="true"></span>
+                      <span class="task-text">Publish v2.4 changelog &amp; customer note</span>
+                      <span class="task-tag">Product</span>
+                    </label>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Roadmap View -->
+              <div class="workspace-view" data-panel="roadmap" hidden>
+                <div class="view-header">
+                  <div>
+                    <h3>Quarter Roadmap</h3>
+                    <p>Quiet timeline across design, web, and platform</p>
+                  </div>
+                  <span class="pill">Q4 · 2026</span>
+                </div>
+                <div class="roadmap-list">
+                  <div class="roadmap-row">
+                    <span class="roadmap-name">Onboarding refresh</span>
+                    <div class="roadmap-track"><span class="bar bar-forest" style="left: 4%; width: 58%;"></span></div>
+                    <span class="mono roadmap-date">Nov – Dec</span>
+                  </div>
+                  <div class="roadmap-row">
+                    <span class="roadmap-name">Digest automations</span>
+                    <div class="roadmap-track"><span class="bar bar-sage" style="left: 22%; width: 46%;"></span></div>
+                    <span class="mono roadmap-date">Nov 18</span>
+                  </div>
+                  <div class="roadmap-row">
+                    <span class="roadmap-name">Permissions v2</span>
+                    <div class="roadmap-track"><span class="bar bar-stone" style="left: 45%; width: 48%;"></span></div>
+                    <span class="mono roadmap-date">Dec – Jan</span>
+                  </div>
+                  <div class="roadmap-row">
+                    <span class="roadmap-name">Public API hooks</span>
+                    <div class="roadmap-track"><span class="bar bar-outline" style="left: 60%; width: 35%;"></span></div>
+                    <span class="mono roadmap-date">Jan 2027</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Decisions View -->
+              <div class="workspace-view" data-panel="decisions" hidden>
+                <div class="view-header">
+                  <div>
+                    <h3>Decision Log</h3>
+                    <p>Every trade-off captured with context and date</p>
+                  </div>
+                  <span class="pill pill-sage">14 approved</span>
+                </div>
+                <div class="decision-list">
+                  <article class="decision-card">
+                    <div class="decision-top">
+                      <strong>Default weekly digests to Friday 3:00 PM</strong>
+                      <span class="mono">ADR-042</span>
+                    </div>
+                    <p>Teams reported higher read rates and fewer Monday catch-up pings during the two-week beta.</p>
+                  </article>
+                  <article class="decision-card">
+                    <div class="decision-top">
+                      <strong>Keep specs readable without sign-in on public links</strong>
+                      <span class="mono">ADR-041</span>
+                    </div>
+                    <p>External stakeholders can review milestones directly, reducing duplicate PDF exports.</p>
+                  </article>
+                  <article class="decision-card">
+                    <div class="decision-top">
+                      <strong>Mirror GitHub PR merges to milestone progress</strong>
+                      <span class="mono">ADR-039</span>
+                    </div>
+                    <p>Removes manual checkbox updates and keeps leadership views accurate automatically.</p>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="logos-section" aria-label="Customer logos">
+      <div class="container">
+        <p class="logos-label">Trusted by thoughtful product teams</p>
+        <div class="logos-grid">
+          <span>NORTHWIND</span>
+          <span>Kestrel</span>
+          <span>HALCYON</span>
+          <span>fieldwork</span>
+          <span>MARROW</span>
+          <span>Solstice</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Capabilities</span>
+          <h2>Everything needed to keep work legible.</h2>
+          <p>Designed around calm writing, explicit decisions, and lightweight tracking—without the clutter of bloated project suites.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M5 4.5H15L19 8.5V19.5H5V4.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M9 12H15M9 15.5H13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Living specs</h3>
+            <p>Write crisp product briefs with embedded milestones, open questions, and linked pull requests that never go stale.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6" />
+                <path d="M8.5 12.2L11 14.7L15.8 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Decision log</h3>
+            <p>Capture the why behind every call in a searchable archive so new teammates never have to guess past trade-offs.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M4 7H14M4 12H20M4 17H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Quiet roadmaps</h3>
+            <p>Share clean quarter views with leadership without maintaining a separate slide deck or color-coded spreadsheet.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="7" cy="6" r="2.2" stroke="currentColor" stroke-width="1.6" />
+                <circle cx="7" cy="18" r="2.2" stroke="currentColor" stroke-width="1.6" />
+                <circle cx="17" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6" />
+                <path d="M7 8.2V15.8M9.2 6.8L14.9 10.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>GitHub sync</h3>
+            <p>Link issues and pull requests directly to specs so merged code automatically updates cycle progress in real time.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="6" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.6" />
+                <path d="M4 8L12 13L20 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Smart digests</h3>
+            <p>Send calm Friday summaries of shipped work, blockers, and upcoming milestones directly to Slack or email.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4L14.5 9.2L20 10L16 14L17 19.5L12 16.8L7 19.5L8 14L4 10L9.5 9.2L12 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Release notes</h3>
+            <p>Turn completed milestones into polished customer changelogs in one click—always accurate, always on brand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Split / How it Works -->
+    <section class="section section-tinted" id="how-it-works">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">How it works</span>
+          <h2>A gentler rhythm for shipping software.</h2>
+          <p>Three lightweight habits that replace sprawling docs, stale tickets, and repetitive check-in calls.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-num mono">01</span>
+            <h3>Capture context once</h3>
+            <p>Start every initiative with a one-page spec outlining the problem, scope, owner, and what success looks like.</p>
+            <div class="step-preview">
+              <div class="mini-line strong">Spec: Fast team invites</div>
+              <div class="mini-line">Goal · Cut setup under 90s</div>
+              <div class="mini-line muted">Status · In review · 2 comments</div>
+            </div>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-num mono">02</span>
+            <h3>Align on decisions</h3>
+            <p>Pin key choices directly beside the work so every engineer, designer, and stakeholder operates from one source of truth.</p>
+            <div class="step-preview">
+              <div class="mini-pill-row">
+                <span class="mini-badge">Approved</span>
+                <span class="mono mini-code">ADR-042</span>
+              </div>
+              <div class="mini-line">Default weekly summary to Friday</div>
+            </div>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-num mono">03</span>
+            <h3>Ship with proof</h3>
+            <p>As pull requests merge on GitHub, Cadence rolls progress up into a clean weekly digest and ready-to-share changelog.</p>
+            <div class="step-preview">
+              <div class="mini-line strong">Weekly digest · Dec 18</div>
+              <div class="mini-bar"><span style="width: 88%;"></span></div>
+              <div class="mini-line muted">4 shipped · 1 in QA · 0 blocked</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="container testimonial-wrap reveal">
+        <span class="eyebrow">Customer stories</span>
+        <blockquote class="testimonial-quote" id="testimonial-quote">
+          “Cadence replaced three weekly status meetings and a fragile spreadsheet in our very first sprint. Writing feels calm again.”
+        </blockquote>
+
+        <div class="testimonial-author" id="testimonial-author">
+          <div class="avatar" id="testimonial-avatar" aria-hidden="true">ML</div>
+          <div>
+            <strong id="testimonial-name">Maya Lin</strong>
+            <span id="testimonial-role">VP of Product, Kestrel Labs</span>
+          </div>
+        </div>
+
+        <div class="testimonial-switcher" role="tablist" aria-label="Select customer quote">
+          <button type="button" class="switcher-btn is-active" data-quote="0" role="tab" aria-selected="true">Kestrel</button>
+          <button type="button" class="switcher-btn" data-quote="1" role="tab" aria-selected="false">Fieldwork</button>
+          <button type="button" class="switcher-btn" data-quote="2" role="tab" aria-selected="false">Solstice</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-tinted" id="pricing">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Pricing</span>
+          <h2>Simple, predictable pricing.</h2>
+          <p>Start free with your core team. Upgrade only when you need deeper automation and workspace controls.</p>
+
+          <div class="billing-toggle" role="group" aria-label="Billing cycle">
+            <button type="button" class="toggle-btn is-active" data-billing="monthly">Monthly</button>
+            <button type="button" class="toggle-btn" data-billing="annual">
+              Annual <span class="save-tag">−20%</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <div class="price-head">
+              <h3>Starter</h3>
+              <p>For small teams establishing a clear shipping rhythm.</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="0" data-annual="0">0</span>
+              <span class="period">/ forever</span>
+            </div>
+            <a href="#cta" class="btn btn-secondary btn-block">Get started</a>
+            <ul class="price-features">
+              <li>Up to 5 team members</li>
+              <li>Unlimited specs &amp; decisions</li>
+              <li>Basic GitHub link previews</li>
+              <li>Public share links</li>
+            </ul>
+          </article>
+
+          <article class="price-card price-card-featured reveal">
+            <div class="popular-badge">Most popular</div>
+            <div class="price-head">
+              <h3>Team</h3>
+              <p>For growing product organizations shipping every week.</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="15" data-annual="12">15</span>
+              <span class="period">/ seat / month</span>
+            </div>
+            <a href="#cta" class="btn btn-primary btn-block">Start 14-day free trial</a>
+            <ul class="price-features">
+              <li>Unlimited team members</li>
+              <li>Automated weekly digests</li>
+              <li>Two-way GitHub PR sync</li>
+              <li>One-click release notes</li>
+              <li>Slack &amp; Linear integrations</li>
+            </ul>
+          </article>
+
+          <article class="price-card reveal">
+            <div class="price-head">
+              <h3>Enterprise</h3>
+              <p>For multi-team orgs needing governance and security.</p>
+            </div>
+            <div class="price-amount">
+              <span class="amount amount-text">Custom</span>
+            </div>
+            <a href="#cta" class="btn btn-secondary btn-block">Talk to sales</a>
+            <ul class="price-features">
+              <li>SAML SSO &amp; SCIM provisioning</li>
+              <li>Audit logs &amp; data residency</li>
+              <li>Dedicated onboarding partner</li>
+              <li>99.95% uptime SLA</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions, answered plainly.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>How is Cadence different from Notion or Jira?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Cadence focuses strictly on the connective layer between product specs, decisions, and shipped milestones. You keep engineering tasks in GitHub or Linear—we keep the context and updates legible.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Do we need to migrate our existing GitHub issues?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>No migration required. Connect a repository in under a minute, link any spec to pull requests or labels, and Cadence mirrors status updates automatically.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Can stakeholders view roadmaps without paying for a seat?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes. Read-only viewers and share links are completely free on every plan, including Starter.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>What happens when our 14-day Team trial ends?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>You can choose to upgrade or seamlessly stay on the free Starter plan. We never delete your specs, decisions, or release history.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Can we export our data anytime?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Always. Every spec, decision record, and changelog exports cleanly to Markdown or JSON with a single click.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section cta-section" id="cta">
+      <div class="container">
+        <div class="cta-card reveal">
+          <h2>Ready for a calmer way to ship?</h2>
+          <p>Start a free workspace in seconds. No credit card, no lengthy onboarding call.</p>
+          <form class="cta-form" id="cta-form" novalidate>
+            <label for="cta-email" class="sr-only">Work email</label>
+            <input
+              id="cta-email"
+              type="email"
+              name="email"
+              placeholder="you@company.com"
+              autocomplete="email"
+              required
+            />
+            <button type="submit" class="btn btn-primary">Create workspace</button>
+          </form>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="brand" aria-label="Cadence home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <rect width="24" height="24" rx="6" fill="#1A4D3E" />
+              <circle cx="9.25" cy="12" r="3.4" stroke="#FAF9F6" stroke-width="1.6" />
+              <circle cx="15.25" cy="12" r="3.4" fill="#FAF9F6" />
+            </svg>
+          </span>
+          <span class="brand-name">Cadence</span>
+        </a>
+        <p>A calm workspace for specs, decisions, and release roadmaps.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#cta">Changelog</a>
+        <a href="#cta">Documentation</a>
+        <a href="#cta">GitHub Guide</a>
+        <a href="#cta">Templates</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#cta">About</a>
+        <a href="#cta">Journal</a>
+        <a href="#cta">Careers</a>
+        <a href="#cta">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#cta">Privacy</a>
+        <a href="#cta">Terms</a>
+        <a href="#cta">Security</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Cadence Software Inc. Built as a clean HTML/CSS/JS product showcase.</p>
+      <a href="https://github.com/PremchandP07/landing_page_intern" target="_blank" rel="noreferrer">View on GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
